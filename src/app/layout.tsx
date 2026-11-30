@@ -17,7 +17,7 @@ const jetBrainsMono = JetBrains_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "VINZ HQ. — Kevin Ferdinand Lieman | AI Systems Architect",
+  title: "VINZ. — Kevin Ferdinand Lieman | AI Systems Architect",
   description:
     "AI Systems Architect & Security-First Automation Engineer. Autonomous AI agents, local-first desktop software, rapid full-stack MVPs, and programmatic video engines for US & EU teams.",
   keywords: [

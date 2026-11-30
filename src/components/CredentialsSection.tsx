@@ -34,6 +34,9 @@ export function CredentialsSection() {
             <h2 className="mt-2 text-3xl font-extrabold tracking-[-0.03em] text-ink sm:text-4xl">
               Verified Cybersecurity &amp; Blue Team Credentials
             </h2>
+            <p className="mt-2 font-mono text-xs tracking-wider text-muted uppercase">
+              PRINCIPAL ARCHITECT CREDENTIALS — KEVIN FERDINAND LIEMAN
+            </p>
           </div>
 
           <div className="inline-flex w-fit items-center gap-2 border border-hairline bg-canvas-elevated px-3 py-1.5 font-mono text-xs font-medium tracking-wider text-ink">

@@ -115,7 +115,7 @@ export function HeroSection({ onOpenFilm }: HeroSectionProps) {
 
             <div className="space-y-3">
               <p className="font-mono text-xs tracking-widest text-muted uppercase">
-                KEVIN FERDINAND LIEMAN // SECURITY-FIRST AUTOMATION ENGINEER
+                KEVIN FERDINAND LIEMAN (VINZ) — FOUNDER OF VINZ HQ
               </p>
               <p className="max-w-xl text-2xl font-bold leading-tight tracking-[-0.02em] text-ink sm:text-3xl">
                 Designed by eye. Scaled with AI.

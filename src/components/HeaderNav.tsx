@@ -31,7 +31,7 @@ export function HeaderNav({ onOpenFilm }: HeaderNavProps) {
           }}
           className="inline-flex min-h-[56px] items-center font-sans text-lg font-extrabold tracking-[-0.04em] text-ink sm:text-xl"
         >
-          VINZ HQ.
+          VINZ.
         </a>
 
         {/* Desktop Nav */}

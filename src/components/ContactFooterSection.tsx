@@ -266,7 +266,7 @@ export function ContactFooterSection({
 
         {/* Footer Bar */}
         <footer className="flex flex-col items-start justify-between gap-3 px-4 py-6 font-mono text-[11px] tracking-widest text-canvas-elevated/65 sm:flex-row sm:items-center sm:px-6 lg:px-8">
-          <p>© 2026 KEVIN FERDINAND LIEMAN / VINZ HQ. ALL RIGHTS RESERVED.</p>
+          <p>© 2026 KEVIN FERDINAND LIEMAN (VINZ). ALL RIGHTS RESERVED.</p>
           <p>SWISS-DUTCH ARCHITECTURAL SYSTEM // JAKARTA — US &amp; EU</p>
         </footer>
       </div>

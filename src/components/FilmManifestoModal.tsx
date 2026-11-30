@@ -765,7 +765,7 @@ function FilmManifestoStage({ onClose }: { onClose: () => void }) {
                 KEVIN FERDINAND LIEMAN
               </h2>
               <p className="mt-4 font-mono text-xs tracking-[0.2em] text-canvas-elevated/80 uppercase sm:text-base">
-                VINZ HQ — NEXT-GEN AI SYSTEMS
+                {`AI SYSTEMS ARCHITECT // FOUNDER OF VINZ HQ`}
               </p>
 
               {finished && (
