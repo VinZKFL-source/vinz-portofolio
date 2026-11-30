@@ -1,0 +1,76 @@
+@import "tailwindcss";
+
+:root {
+  --canvas: #ECECE8;
+  --canvas-elevated: #F8F8F6;
+  --void: #09090B;
+  --ink: #0D0D0F;
+  --muted: #686864;
+  --hairline-light: #D8D8D3;
+  --hairline-dark: #222226;
+  --emerald: #10B981;
+}
+
+@theme inline {
+  --color-canvas: var(--canvas);
+  --color-canvas-elevated: var(--canvas-elevated);
+  --color-void: var(--void);
+  --color-ink: var(--ink);
+  --color-muted: var(--muted);
+  --color-hairline: var(--hairline-light);
+  --color-hairline-dark: var(--hairline-dark);
+  --color-emerald: var(--emerald);
+  --font-sans: var(--font-jakarta), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-mono), ui-monospace, SFMono-Regular, monospace;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 4.5rem;
+  background-color: var(--canvas);
+  color: var(--ink);
+}
+
+body {
+  background-color: var(--canvas);
+  color: var(--ink);
+  font-family: var(--font-jakarta), ui-sans-serif, system-ui, sans-serif;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Accessibility & Interaction Affordances (R-32, R-39) */
+a[href],
+button:not(:disabled),
+summary,
+select:not(:disabled),
+[role="button"]:not([aria-disabled="true"]) {
+  cursor: pointer;
+}
+
+button:disabled,
+[aria-disabled="true"] {
+  cursor: not-allowed;
+}
+
+:focus-visible {
+  outline: 2px solid var(--ink);
+  outline-offset: 2px;
+}
+
+.dark-surface :focus-visible {
+  outline: 2px solid var(--canvas-elevated);
+  outline-offset: 2px;
+}
+
+::selection {
+  background-color: var(--ink);
+  color: var(--canvas-elevated);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
