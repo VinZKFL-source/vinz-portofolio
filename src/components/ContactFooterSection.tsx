@@ -90,7 +90,7 @@ export function ContactFooterSection({
           </h2>
 
           <p className="mt-5 max-w-2xl text-base leading-relaxed text-canvas-elevated/80 sm:text-lg">
-            Reach out directly via email, X, or WhatsApp with your project brief
+            Reach out directly via email, X, WhatsApp, or TikTok with your project brief
             for a custom architectural proposal.
           </p>
         </div>
@@ -148,7 +148,7 @@ export function ContactFooterSection({
         </div>
 
         {/* Interactive Direct Contact Grid */}
-        <div className="grid grid-cols-1 divide-y divide-hairline-dark border-b border-hairline-dark md:grid-cols-2 md:divide-y-0 lg:grid-cols-4">
+        <div className="grid grid-cols-1 divide-y divide-hairline-dark border-b border-hairline-dark md:grid-cols-2 md:divide-y-0 lg:grid-cols-5">
           {/* 1. Email Order (Copy + Mailto) */}
           <div className="flex flex-col justify-between gap-6 border-hairline-dark p-6 md:border-r md:border-b lg:border-b-0">
             <div>
@@ -240,11 +240,48 @@ export function ContactFooterSection({
             </a>
           </div>
 
-          {/* 4. LinkedIn Profile */}
+          {/* 4. TikTok Clips */}
+          <div className="flex flex-col justify-between gap-6 border-hairline-dark p-6 md:border-r lg:border-r">
+            <div>
+              <p className="font-mono text-[11px] tracking-widest text-canvas-elevated/60">
+                04 // TIKTOK CLIPS
+              </p>
+              <p className="mt-3 font-mono text-sm font-semibold break-all text-canvas-elevated">
+                {CONTACT_INFO.tiktokFootballHandle}
+                <br />
+                {CONTACT_INFO.tiktokFunnyHandle}
+              </p>
+            </div>
+
+            <div className="flex flex-col gap-2">
+              <a
+                href={CONTACT_INFO.tiktokFootballUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                onClick={playClick}
+                className="inline-flex min-h-[44px] items-center justify-between border border-hairline-dark px-4 font-mono text-xs font-medium tracking-wider text-canvas-elevated transition-colors hover:border-canvas-elevated hover:bg-canvas-elevated hover:text-void"
+              >
+                <span>FOOTBALL CLIPS</span>
+                <ArrowUpRight className="h-4 w-4" strokeWidth={1.5} aria-hidden="true" />
+              </a>
+              <a
+                href={CONTACT_INFO.tiktokFunnyUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                onClick={playClick}
+                className="inline-flex min-h-[44px] items-center justify-between border border-hairline-dark px-4 font-mono text-xs font-medium tracking-wider text-canvas-elevated transition-colors hover:border-canvas-elevated hover:bg-canvas-elevated hover:text-void"
+              >
+                <span>FUNNY CLIPS</span>
+                <ArrowUpRight className="h-4 w-4" strokeWidth={1.5} aria-hidden="true" />
+              </a>
+            </div>
+          </div>
+
+          {/* 5. LinkedIn Profile */}
           <div className="flex flex-col justify-between gap-6 p-6">
             <div>
               <p className="font-mono text-[11px] tracking-widest text-canvas-elevated/60">
-                04 // LINKEDIN PROFILE
+                05 // LINKEDIN PROFILE
               </p>
               <p className="mt-3 font-mono text-sm font-semibold break-all text-canvas-elevated">
                 {CONTACT_INFO.linkedinDisplay}
