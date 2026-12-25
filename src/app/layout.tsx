@@ -17,18 +17,18 @@ const jetBrainsMono = JetBrains_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "VINZ. — Kevin Ferdinand Lieman | AI Systems Architect",
+  title: "VINZ. — Kevin Ferdinand Lieman | Clipper, UGC & Landing Pages",
   description:
-    "AI Systems Architect & Security-First Automation Engineer. Autonomous AI agents, local-first desktop software, rapid full-stack MVPs, and programmatic video engines for US & EU teams.",
+    "Short-form clipper and faceless UGC producer, landing page builder, and cybersecurity-certified operator based in Indonesia, working online over chat/email."
   keywords: [
-    "AI Systems Architect",
-    "Security-First Automation",
+    "Short-Form Clipper",
+    "Faceless UGC",
+    "Landing Pages",
     "Kevin Ferdinand Lieman",
     "VinZ HQ",
-    "Tauri",
     "Next.js",
-    "Multi-Agent Systems",
-    "Remotion",
+    "TikTok Clips",
+    "Missed-Call Recovery",
   ],
 };
 

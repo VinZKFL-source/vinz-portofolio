@@ -31,11 +31,9 @@ export interface CredentialItem {
 }
 
 export const HERO_CAPABILITIES = [
-  "AI AGENTS & WORKFLOWS",
-  "CUSTOM AI SOFTWARE",
-  "RAPID FULL-STACK MVPS",
   "SHORT-FORM CLIP & UGC PRODUCTION",
-  "SECURITY-FIRST AUDITS",
+  "LANDING PAGES & EDITORIAL SITES",
+  "MISSED-CALL RECOVERY — FOUNDING PILOT",
 ] as const;
 
 export const SELECTED_SYSTEMS: SelectedSystem[] = [
@@ -67,11 +65,11 @@ export const SELECTED_SYSTEMS: SelectedSystem[] = [
     name: "VinZ HQ",
     subtitle: "Missed-Call Recovery for Home-Services Businesses",
     summary:
-      "An English landing page and async chat/email funnel offering missed-call recovery to home-services businesses in the US and Australia: every missed call gets an instant text-back and a booked job instead of a lost lead. Founding pilot at USD 500 setup + USD 497/month. Honest status: pre-client, no outreach sent yet, revenue Rp0.",
+      "An English landing page and async chat/email funnel offering missed-call recovery to home-services businesses in the US and Australia: every missed call gets an instant text-back and a booked job instead of a lost lead. Founding pilot at USD 500 setup + USD 497/month, built and validated together with the first client — not a ready-made product yet. Honest status: pre-client, no outreach sent yet, revenue Rp0.",
     architecture:
       "Chat/email-only funnel by design: short lead form, written proposal, approval by reply. No sales calls. Landing page live as a demo; backend automation is the next build step.",
     tags: [
-      "AI Automation",
+      "Founding Pilot",
       "Home Services",
       "Async Funnel",
       "US / Australia",
@@ -109,21 +107,8 @@ export const SELECTED_SYSTEMS: SelectedSystem[] = [
 
 export const SERVICES_LIST: ServiceScope[] = [
   {
-    id: "autonomous-agents",
-    index: "01",
-    title: "Autonomous AI Agents & Workflow Automation",
-    description:
-      "Custom autonomous agents, Telegram/Discord bots, API integrations, and resilient multi-LLM routing that eliminate manual bottlenecks.",
-    deliverables: [
-      "Multi-LLM Fallback",
-      "Telegram / Discord Bots",
-      "API Orchestration",
-    ],
-    scopePreset: "Autonomous AI Agents & Workflow Automation",
-  },
-  {
     id: "clipper-ugc",
-    index: "02",
+    index: "01",
     title: "Short-Form Clipper & Faceless UGC Production",
     description:
       "Daily clips cut from your livestreams or podcasts, plus faceless UGC videos for brands: moment selection, vertical edit, synced subtitles, and copy-ready titles and hashtags.",
@@ -135,35 +120,30 @@ export const SERVICES_LIST: ServiceScope[] = [
     scopePreset: "Short-Form Clipper & Faceless UGC Production",
   },
   {
-    id: "rapid-mvp",
-    index: "03",
-    title: "Rapid Full-Stack MVP & Web Engineering",
+    id: "landing-pages",
+    index: "02",
+    title: "Landing Pages & Editorial Sites",
     description:
-      "Production-grade SaaS MVPs, high-converting editorial websites, and full-stack web apps shipped at AI-accelerated speed.",
-    deliverables: ["Full-Stack SaaS MVP", "Editorial Web Systems", "Production APIs"],
-    scopePreset: "Rapid Full-Stack MVP & Web Engineering",
-  },
-  {
-    id: "missed-call-recovery",
-    index: "04",
-    title: "Missed-Call Recovery & Lead Automation",
-    description:
-      "Instant text-back and follow-up automation for home-services businesses, so a missed call becomes a booked job instead of a lost lead. Set up and run fully over chat/email.",
-    deliverables: ["Instant Text-Back", "Lead Follow-Up", "Async Onboarding"],
-    scopePreset: "Missed-Call Recovery & Lead Automation",
-  },
-  {
-    id: "security-audits",
-    index: "05",
-    title: "AI Research, Data Pipelines & Security-First Audits",
-    description:
-      "Multi-agent deep market research, structured data extraction/enrichment, and foundational cybersecurity hardening for AI infrastructure.",
+      "Editorial landing pages and offer sites like this portfolio and the VinZ HQ landing page: clear positioning, async chat/email funnel, and a design that does not look like a template.",
     deliverables: [
-      "Deep Research Agents",
-      "Data Enrichment",
-      "AI Infra Hardening",
+      "Editorial Landing Page",
+      "Async Lead Funnel",
+      "Portfolio / Offer Site",
     ],
-    scopePreset: "AI Research, Data Pipelines & Security-First Audits",
+    scopePreset: "Landing Pages & Editorial Sites",
+  },
+  {
+    id: "missed-call-founding-pilot",
+    index: "03",
+    title: "Missed-Call Recovery — Founding Pilot",
+    description:
+      "For US/Australia home-services businesses: a founding pilot built and validated together with the first client, so a missed call becomes a text-back and a booked job instead of a lost lead. Not a ready-made product yet — the backend is built with you, fully over chat/email.",
+    deliverables: [
+      "Founding Pilot Build",
+      "Instant Text-Back Setup",
+      "Chat / Email Onboarding",
+    ],
+    scopePreset: "Missed-Call Recovery — Founding Pilot",
   },
 ];
 

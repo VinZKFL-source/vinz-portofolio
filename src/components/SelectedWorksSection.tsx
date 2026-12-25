@@ -141,7 +141,7 @@ export function SelectedWorksSection() {
               [01] SELECTED WORKS
             </p>
             <h2 className="mt-2 text-3xl font-extrabold tracking-[-0.03em] text-ink sm:text-4xl">
-              Production AI Systems &amp; Engines
+              Selected Work, With Receipts
             </h2>
           </div>
           <p className="font-mono text-xs tracking-wider text-muted">

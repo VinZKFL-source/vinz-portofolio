@@ -32,7 +32,7 @@ const SCENES: SceneMeta[] = [
   { index: 7, code: "07 / 07", label: "SIGNATURE", startMs: 19500, endMs: 22000, dark: true },
 ];
 
-const ORBIT_TECHS = ["Next.js", "Python", "Tauri", "LLM Agents", "CyberSec"] as const;
+const ORBIT_TECHS = ["Next.js", "Python", "FFmpeg", "TypeScript", "CyberSec"] as const;
 
 function FilmManifestoStage({ onClose }: { onClose: () => void }) {
   const { soundEnabled, toggleSound } = useSound();

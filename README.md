@@ -1,16 +1,17 @@
 # VinZ Portfolio
 
-Personal portfolio of Kevin Ferdinand Lieman (VinZ) — AI automation builder,
-short-form clip & faceless UGC producer, and cybersecurity-certified operator
-based in Indonesia, working with clients online over chat/email.
+Personal portfolio of Kevin Ferdinand Lieman (VinZ) — short-form clip &
+faceless UGC producer and landing page builder, cybersecurity-certified,
+based in Indonesia and working with clients online over chat/email.
 
 ## What is on the site
 
 - **VinZ Bridge / Devina** — PC companion and audited task queue connecting a
   cloud AI operator to local workers, with a screen-permission switch that is
   off by default. Stages 1-5B proven.
-- **VinZ HQ** — missed-call recovery offer for US/Australia home-services
-  businesses (founding pilot USD 500 + USD 497/month), async chat/email funnel.
+- **VinZ HQ** — missed-call recovery founding pilot for US/Australia
+  home-services businesses (USD 500 + USD 497/month), built and validated
+  together with the first client over an async chat/email funnel.
   Pre-client; revenue honestly Rp0 until the first client lands.
 - **Clipper & UGC Production** — two TikTok clip channels
   ([@vinz_footballclipper](https://www.tiktok.com/@vinz_footballclipper),

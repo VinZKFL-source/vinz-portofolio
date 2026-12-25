@@ -25,13 +25,13 @@ export function ContactFooterSection({
   const [copiedBrief, setCopiedBrief] = useState(false);
 
   const briefText = useMemo(() => {
-    const scopeLabel = selectedScope || "Custom AI System / Automation Architecture";
+    const scopeLabel = selectedScope || "Clipper, UGC, or Landing Page Project";
     return `Hi Kevin (VinZ HQ),\n\nI'd like to request a custom architectural proposal for:\nScope: ${scopeLabel}\n\nProject Overview:\n- Objective:\n- Current bottleneck:\n- Target timeline:\n`;
   }, [selectedScope]);
 
   const mailtoHref = useMemo(() => {
     const subject = selectedScope
-      ? `Custom Scope Inquiry — ${selectedScope}`
+      ? `Project Inquiry — ${selectedScope}`
       : "Project Inquiry — VinZ HQ";
     return `mailto:${CONTACT_INFO.email}?subject=${encodeURIComponent(
       subject,
@@ -40,8 +40,8 @@ export function ContactFooterSection({
 
   const whatsappHref = useMemo(() => {
     const text = selectedScope
-      ? `Hi Kevin (VinZ HQ), I'd like to discuss a custom scope for: ${selectedScope}.`
-      : "Hi Kevin (VinZ HQ), I'd like to discuss a custom AI system project.";
+      ? `Hi Kevin (VinZ HQ), I'd like to discuss a project: ${selectedScope}.`
+      : "Hi Kevin (VinZ HQ), I'd like to discuss a clipper, UGC, or landing page project.";
     return `${CONTACT_INFO.whatsappUrl}?text=${encodeURIComponent(text)}`;
   }, [selectedScope]);
 
@@ -86,7 +86,7 @@ export function ContactFooterSection({
           </div>
 
           <h2 className="max-w-4xl text-[clamp(2rem,5vw,4.25rem)] font-extrabold leading-[0.98] tracking-[-0.04em] text-canvas-elevated">
-            Ready to replace manual bottlenecks with autonomous AI systems?
+            Ready to turn your livestreams, brand, or offer into content and pages that ship?
           </h2>
 
           <p className="mt-5 max-w-2xl text-base leading-relaxed text-canvas-elevated/80 sm:text-lg">

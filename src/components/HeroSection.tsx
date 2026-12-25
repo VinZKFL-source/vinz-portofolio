@@ -109,7 +109,7 @@ export function HeroSection({ onOpenFilm }: HeroSectionProps) {
                 className="inline-block h-2 w-2 shrink-0 bg-emerald"
               />
               <span>
-                AVAILABLE FOR CUSTOM PROJECTS — JAKARTA / REMOTE (US &amp; EU)
+                AVAILABLE FOR CLIP, UGC &amp; LANDING PAGE PROJECTS — REMOTE
               </span>
             </div>
 
@@ -141,7 +141,7 @@ export function HeroSection({ onOpenFilm }: HeroSectionProps) {
           <div className="flex flex-col justify-between lg:col-span-5 lg:pl-8">
             <div className="mb-3 flex items-center justify-between border-b border-hairline pb-2 font-mono text-[11px] tracking-widest text-muted">
               <span>CAPABILITY INDEX</span>
-              <span>SYS // 05</span>
+              <span>SYS // 03</span>
             </div>
 
             <ul className="divide-y divide-hairline border-b border-hairline">
@@ -152,7 +152,7 @@ export function HeroSection({ onOpenFilm }: HeroSectionProps) {
                 >
                   <span>+ {cap}</span>
                   <span className="text-[11px] text-muted" aria-hidden="true">
-                    READY
+                    {cap.includes("FOUNDING PILOT") ? "PILOT" : "READY"}
                   </span>
                 </li>
               ))}

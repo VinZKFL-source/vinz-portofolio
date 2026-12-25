@@ -28,10 +28,10 @@ export function ServicesSection({ onSelectScope }: ServicesSectionProps) {
         <div className="flex flex-col justify-between gap-4 border-b border-hairline px-4 py-6 sm:flex-row sm:items-end sm:px-6 lg:px-8">
           <div>
             <p className="font-mono text-xs font-semibold tracking-widest text-muted">
-              [02] WHAT I BUILD — CUSTOM SCOPE
+              [02] SERVICES — ONLY WHAT I CAN SHIP
             </p>
             <h2 className="mt-2 text-3xl font-extrabold tracking-[-0.03em] text-ink sm:text-4xl">
-              Engineering Capabilities
+              What I Can Ship Now
             </h2>
           </div>
           <p className="font-mono text-xs tracking-wider text-muted">
@@ -95,7 +95,7 @@ export function ServicesSection({ onSelectScope }: ServicesSectionProps) {
                     onClick={() => handleRequestScope(service.scopePreset)}
                     className="inline-flex min-h-[44px] w-full items-center justify-between border border-ink bg-canvas px-4 font-mono text-xs font-semibold tracking-wider text-ink transition-colors hover:bg-ink hover:text-canvas-elevated"
                   >
-                    <span>Request Custom Scope</span>
+                    <span>Request This Service</span>
                     <ArrowRight className="h-3.5 w-3.5" strokeWidth={1.5} aria-hidden="true" />
                   </button>
                 </div>
