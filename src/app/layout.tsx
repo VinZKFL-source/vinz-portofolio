@@ -19,7 +19,7 @@ const jetBrainsMono = JetBrains_Mono({
 export const metadata: Metadata = {
   title: "VINZ. — Kevin Ferdinand Lieman | Clipper, UGC & Landing Pages",
   description:
-    "Short-form clipper and faceless UGC producer, landing page builder, and cybersecurity-certified operator based in Indonesia, working online over chat/email."
+    "Short-form clipper and faceless UGC producer, landing page builder, and cybersecurity-certified operator based in Indonesia, working online over chat/email.",
   keywords: [
     "Short-Form Clipper",
     "Faceless UGC",
