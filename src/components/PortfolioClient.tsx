@@ -5,7 +5,6 @@ import { SoundProvider } from "@/components/SoundProvider";
 import { HeaderNav } from "@/components/HeaderNav";
 import { HeroSection } from "@/components/HeroSection";
 import { SelectedWorksSection } from "@/components/SelectedWorksSection";
-import { ServicesSection } from "@/components/ServicesSection";
 import { CredentialsSection } from "@/components/CredentialsSection";
 import { ContactFooterSection } from "@/components/ContactFooterSection";
 import { FilmManifestoModal } from "@/components/FilmManifestoModal";
@@ -13,7 +12,6 @@ import { soundEngine } from "@/lib/sound";
 
 function PortfolioShell() {
   const [filmOpen, setFilmOpen] = useState(false);
-  const [selectedScope, setSelectedScope] = useState("");
 
   const handleOpenFilm = useCallback(() => {
     soundEngine.unlock();
@@ -31,12 +29,8 @@ function PortfolioShell() {
       <main>
         <HeroSection onOpenFilm={handleOpenFilm} />
         <SelectedWorksSection />
-        <ServicesSection onSelectScope={setSelectedScope} />
         <CredentialsSection />
-        <ContactFooterSection
-          selectedScope={selectedScope}
-          onChangeScope={setSelectedScope}
-        />
+        <ContactFooterSection />
       </main>
 
       <FilmManifestoModal open={filmOpen} onClose={handleCloseFilm} />

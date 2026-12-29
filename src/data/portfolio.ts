@@ -12,15 +12,6 @@ export interface SelectedSystem {
   }[];
 }
 
-export interface ServiceScope {
-  id: string;
-  index: string;
-  title: string;
-  description: string;
-  deliverables: string[];
-  scopePreset: string;
-}
-
 export interface CredentialItem {
   id: string;
   index: string;
@@ -33,7 +24,7 @@ export interface CredentialItem {
 export const HERO_CAPABILITIES = [
   "SHORT-FORM CLIP & UGC PRODUCTION",
   "LANDING PAGES & EDITORIAL SITES",
-  "MISSED-CALL RECOVERY — FOUNDING PILOT",
+  "AI AGENTS & CYBERSECURITY",
 ] as const;
 
 export const SELECTED_SYSTEMS: SelectedSystem[] = [
@@ -65,18 +56,18 @@ export const SELECTED_SYSTEMS: SelectedSystem[] = [
     name: "VinZ HQ",
     subtitle: "Missed-Call Recovery for Home-Services Businesses",
     summary:
-      "An English landing page and async chat/email funnel offering missed-call recovery to home-services businesses in the US and Australia: every missed call gets an instant text-back and a booked job instead of a lost lead. Founding pilot at USD 500 setup + USD 497/month, built and validated together with the first client — not a ready-made product yet. Honest status: pre-client, no outreach sent yet, revenue Rp0.",
+      "An English landing page with an async chat/email funnel, built as a working demo of positioning, page structure, and funnel design for an AI automation concept aimed at home-services businesses. Honest status: pre-client, no outreach sent yet, revenue Rp0.",
     architecture:
-      "Chat/email-only funnel by design: short lead form, written proposal, approval by reply. No sales calls. Landing page live as a demo; backend automation is the next build step.",
+      "Chat/email-only funnel by design: short lead form and written replies. Landing page live as a demo of positioning and funnel structure.",
     tags: [
-      "Founding Pilot",
+      "Landing Page",
       "Home Services",
       "Async Funnel",
       "US / Australia",
       "Pre-Client",
     ],
     telemetrySpecs: [
-      { label: "OFFER", value: "Founding Pilot USD 500 + 497/mo" },
+      { label: "FOCUS", value: "Positioning & Funnel Design" },
       { label: "FUNNEL", value: "Chat / Email Only, No Calls" },
       { label: "STATUS", value: "Pre-Client, Revenue Rp0" },
     ],
@@ -102,48 +93,6 @@ export const SELECTED_SYSTEMS: SelectedSystem[] = [
       { label: "FUNNY CLIPS", value: "7 Videos, Top Clip 379 Views" },
       { label: "UGC", value: "Faceless UGC for JIVA" },
     ],
-  },
-];
-
-export const SERVICES_LIST: ServiceScope[] = [
-  {
-    id: "clipper-ugc",
-    index: "01",
-    title: "Short-Form Clipper & Faceless UGC Production",
-    description:
-      "Daily clips cut from your livestreams or podcasts, plus faceless UGC videos for brands: moment selection, vertical edit, synced subtitles, and copy-ready titles and hashtags.",
-    deliverables: [
-      "Streamer / Pundit Clips",
-      "Faceless UGC Videos",
-      "Subtitles & Titles Included",
-    ],
-    scopePreset: "Short-Form Clipper & Faceless UGC Production",
-  },
-  {
-    id: "landing-pages",
-    index: "02",
-    title: "Landing Pages & Editorial Sites",
-    description:
-      "Editorial landing pages and offer sites like this portfolio and the VinZ HQ landing page: clear positioning, async chat/email funnel, and a design that does not look like a template.",
-    deliverables: [
-      "Editorial Landing Page",
-      "Async Lead Funnel",
-      "Portfolio / Offer Site",
-    ],
-    scopePreset: "Landing Pages & Editorial Sites",
-  },
-  {
-    id: "missed-call-founding-pilot",
-    index: "03",
-    title: "Missed-Call Recovery — Founding Pilot",
-    description:
-      "For US/Australia home-services businesses: a founding pilot built and validated together with the first client, so a missed call becomes a text-back and a booked job instead of a lost lead. Not a ready-made product yet — the backend is built with you, fully over chat/email.",
-    deliverables: [
-      "Founding Pilot Build",
-      "Instant Text-Back Setup",
-      "Chat / Email Onboarding",
-    ],
-    scopePreset: "Missed-Call Recovery — Founding Pilot",
   },
 ];
 

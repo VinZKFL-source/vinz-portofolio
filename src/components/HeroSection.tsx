@@ -109,13 +109,13 @@ export function HeroSection({ onOpenFilm }: HeroSectionProps) {
                 className="inline-block h-2 w-2 shrink-0 bg-emerald"
               />
               <span>
-                AVAILABLE FOR CLIP, UGC &amp; LANDING PAGE PROJECTS — REMOTE
+                COMPUTER SCIENCE — BINUS UNIVERSITY, SEMESTER 7
               </span>
             </div>
 
             <div className="space-y-3">
               <p className="font-mono text-xs tracking-widest text-muted uppercase">
-                KEVIN FERDINAND LIEMAN (VINZ) — FOUNDER OF VINZ HQ
+                KEVIN FERDINAND LIEMAN — TANGERANG, INDONESIA
               </p>
               <p className="max-w-xl text-2xl font-bold leading-tight tracking-[-0.02em] text-ink sm:text-3xl">
                 Designed by eye. Scaled with AI.
@@ -152,7 +152,7 @@ export function HeroSection({ onOpenFilm }: HeroSectionProps) {
                 >
                   <span>+ {cap}</span>
                   <span className="text-[11px] text-muted" aria-hidden="true">
-                    {cap.includes("FOUNDING PILOT") ? "PILOT" : "READY"}
+                    "2026"
                   </span>
                 </li>
               ))}
@@ -178,11 +178,11 @@ export function HeroSection({ onOpenFilm }: HeroSectionProps) {
 
           <div className="flex justify-start md:col-span-5 md:justify-end">
             <a
-              href="#contact"
+              href="#work"
               onClick={playClick}
               className="inline-flex min-h-[44px] w-full items-center justify-center gap-3 border border-ink bg-ink px-6 font-mono text-xs font-semibold tracking-wider text-canvas-elevated transition-colors hover:bg-canvas-elevated hover:text-ink sm:w-auto"
             >
-              <span>START A PROJECT</span>
+              <span>VIEW SELECTED WORK</span>
               <ArrowRight className="h-4 w-4" strokeWidth={1.5} aria-hidden="true" />
             </a>
           </div>

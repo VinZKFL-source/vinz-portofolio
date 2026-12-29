@@ -10,7 +10,6 @@ interface HeaderNavProps {
 
 const NAV_LINKS = [
   { href: "#work", label: "WORK" },
-  { href: "#services", label: "SERVICES" },
   { href: "#credentials", label: "CREDENTIALS" },
   { href: "#contact", label: "CONTACT" },
 ] as const;
@@ -29,9 +28,9 @@ export function HeaderNav({ onOpenFilm }: HeaderNavProps) {
             playClick();
             setMobileMenuOpen(false);
           }}
-          className="inline-flex min-h-[56px] items-center font-sans text-lg font-extrabold tracking-[-0.04em] text-ink sm:text-xl"
+          className="inline-flex min-h-[56px] items-center font-sans text-sm font-extrabold tracking-[-0.02em] text-ink sm:text-base"
         >
-          VINZ.
+          KEVIN FERDINAND LIEMAN
         </a>
 
         {/* Desktop Nav */}
