@@ -38,9 +38,9 @@ export function ContactFooterSection() {
       id="contact"
       className="dark-surface bg-void text-canvas-elevated"
     >
-      <div className="mx-auto max-w-[1440px]">
+      <div className="w-full">
         {/* Section Header + Headline */}
-        <div className="border-b border-hairline-dark px-4 py-10 sm:px-6 sm:py-14 lg:px-8">
+        <div className="border-b border-hairline-dark px-4 py-10 sm:px-6 sm:py-14 lg:px-12 xl:px-16">
           <div className="mb-6 flex flex-wrap items-center justify-between gap-4">
             <p className="font-mono text-xs font-semibold tracking-widest text-canvas-elevated/70">
               [03] CONTACT
@@ -51,11 +51,11 @@ export function ContactFooterSection() {
             </span>
           </div>
 
-          <h2 className="max-w-4xl text-[clamp(2rem,5vw,4.25rem)] font-extrabold leading-[0.98] tracking-[-0.04em] text-canvas-elevated">
+          <h2 className="max-w-6xl text-[clamp(2.25rem,5.5vw,6rem)] font-extrabold leading-[0.98] tracking-[-0.04em] text-canvas-elevated">
             Work, credentials, and ways to reach me.
           </h2>
 
-          <p className="mt-5 max-w-2xl text-base leading-relaxed text-canvas-elevated/80 sm:text-lg">
+          <p className="mt-6 max-w-3xl text-lg leading-relaxed text-canvas-elevated/80 sm:text-lg">
             I am a Computer Science student at Binus University working on AI
             agents, cybersecurity, short-form video, and web projects.
           </p>
@@ -216,7 +216,7 @@ export function ContactFooterSection() {
         </div>
 
         {/* Footer Bar */}
-        <footer className="flex flex-col items-start justify-between gap-3 px-4 py-6 font-mono text-[11px] tracking-widest text-canvas-elevated/65 sm:flex-row sm:items-center sm:px-6 lg:px-8">
+        <footer className="flex flex-col items-start justify-between gap-3 px-4 py-6 font-mono text-[11px] tracking-widest text-canvas-elevated/65 sm:flex-row sm:items-center sm:px-6 lg:px-12 xl:px-16">
           <p>© 2026 KEVIN FERDINAND LIEMAN. ALL RIGHTS RESERVED.</p>
           <p>SWISS-DUTCH ARCHITECTURAL SYSTEM // JAKARTA — US &amp; EU</p>
         </footer>

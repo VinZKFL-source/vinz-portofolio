@@ -32,7 +32,7 @@ function SystemRow({
         onClick={onToggle}
         aria-expanded={isExpanded}
         aria-controls={`spec-${system.id}`}
-        className="grid w-full grid-cols-1 gap-6 px-4 py-8 text-left sm:px-6 lg:grid-cols-12 lg:gap-8 lg:px-8"
+        className="grid w-full grid-cols-1 gap-8 px-4 py-10 xl:py-14 text-left sm:px-6 lg:grid-cols-12 lg:gap-8 lg:px-12 xl:px-16"
       >
         {/* Index & Identity */}
         <div className="lg:col-span-4">
@@ -44,7 +44,7 @@ function SystemRow({
               {`SYSTEM // ${system.index}`}
             </span>
           </div>
-          <h3 className="text-2xl font-extrabold tracking-[-0.03em] text-ink sm:text-3xl">
+          <h3 className="text-3xl font-extrabold tracking-[-0.03em] text-ink sm:text-4xl xl:text-5xl">
             {system.index} / {system.name}
           </h3>
           <p className="mt-1 font-mono text-xs tracking-wide text-muted">
@@ -93,7 +93,7 @@ function SystemRow({
       {isExpanded && (
         <div
           id={`spec-${system.id}`}
-          className="border-t border-hairline bg-canvas-elevated px-4 py-6 sm:px-6 lg:px-8"
+          className="border-t border-hairline bg-canvas-elevated px-4 py-6 sm:px-6 lg:px-12 xl:px-16"
         >
           <div className="grid grid-cols-1 gap-6 lg:grid-cols-12">
             <div className="lg:col-span-5">
@@ -133,14 +133,14 @@ export function SelectedWorksSection() {
 
   return (
     <section id="work" className="border-b border-hairline bg-canvas">
-      <div className="mx-auto max-w-[1440px]">
+      <div className="w-full">
         {/* Section Header */}
-        <div className="flex flex-col justify-between gap-4 border-b border-hairline px-4 py-6 sm:flex-row sm:items-end sm:px-6 lg:px-8">
+        <div className="flex flex-col justify-between gap-4 border-b border-hairline px-4 py-6 sm:flex-row sm:items-end sm:px-6 lg:px-12 xl:px-16">
           <div>
             <p className="font-mono text-xs font-semibold tracking-widest text-muted">
               [01] SELECTED WORKS
             </p>
-            <h2 className="mt-2 text-3xl font-extrabold tracking-[-0.03em] text-ink sm:text-4xl">
+            <h2 className="mt-2 text-4xl font-extrabold tracking-[-0.03em] text-ink sm:text-5xl xl:text-6xl">
               Selected Work, With Receipts
             </h2>
           </div>

@@ -24,14 +24,14 @@ export function CredentialsSection() {
 
   return (
     <section id="credentials" className="border-b border-hairline bg-canvas">
-      <div className="mx-auto max-w-[1440px]">
+      <div className="w-full">
         {/* Section Header */}
-        <div className="flex flex-col justify-between gap-4 border-b border-hairline px-4 py-6 sm:flex-row sm:items-end sm:px-6 lg:px-8">
+        <div className="flex flex-col justify-between gap-4 border-b border-hairline px-4 py-6 sm:flex-row sm:items-end sm:px-6 lg:px-12 xl:px-16">
           <div>
             <p className="font-mono text-xs font-semibold tracking-widest text-muted">
               [03] SECURITY &amp; TECHNICAL CREDENTIALS
             </p>
-            <h2 className="mt-2 text-3xl font-extrabold tracking-[-0.03em] text-ink sm:text-4xl">
+            <h2 className="mt-2 text-4xl font-extrabold tracking-[-0.03em] text-ink sm:text-5xl xl:text-6xl">
               Verified Cybersecurity &amp; Blue Team Credentials
             </h2>
             <p className="mt-2 font-mono text-xs tracking-wider text-muted uppercase">
@@ -46,7 +46,7 @@ export function CredentialsSection() {
         </div>
 
         {/* Desktop Table Header */}
-        <div className="hidden grid-cols-12 border-b border-hairline bg-canvas-elevated px-4 py-3 font-mono text-[11px] font-semibold tracking-widest text-muted uppercase sm:px-6 lg:grid lg:px-8">
+        <div className="hidden grid-cols-12 border-b border-hairline bg-canvas-elevated px-4 py-3 font-mono text-[11px] font-semibold tracking-widest text-muted uppercase sm:px-6 lg:grid lg:px-12 xl:px-16">
           <div className="col-span-1">NO.</div>
           <div className="col-span-5">CREDENTIAL</div>
           <div className="col-span-2">ISSUER</div>
@@ -61,7 +61,7 @@ export function CredentialsSection() {
             return (
               <div
                 key={cred.id}
-                className="grid grid-cols-1 gap-3 px-4 py-5 transition-colors hover:bg-canvas-elevated sm:px-6 lg:grid-cols-12 lg:items-center lg:gap-4 lg:px-8"
+                className="grid grid-cols-1 gap-3 px-4 py-5 transition-colors hover:bg-canvas-elevated sm:px-6 lg:grid-cols-12 lg:items-center lg:gap-4 lg:px-12 xl:px-16"
               >
                 <div className="font-mono text-xs font-semibold text-muted lg:col-span-1">
                   {cred.index}

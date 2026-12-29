@@ -98,7 +98,7 @@ export function HeroSection({ onOpenFilm }: HeroSectionProps) {
         +
       </span>
 
-      <div className="mx-auto max-w-[1440px] px-4 pt-8 pb-0 sm:px-6 lg:px-8">
+      <div className="w-full px-4 pt-10 pb-0 xl:pt-14 sm:px-6 lg:px-12 xl:px-16">
         {/* Upper Editorial Grid */}
         <div className="grid grid-cols-1 gap-8 border-b border-hairline pb-8 lg:grid-cols-12 lg:gap-0">
           {/* Top-Left Editorial Tagline + Live Status */}
@@ -117,7 +117,7 @@ export function HeroSection({ onOpenFilm }: HeroSectionProps) {
               <p className="font-mono text-xs tracking-widest text-muted uppercase">
                 KEVIN FERDINAND LIEMAN — TANGERANG, INDONESIA
               </p>
-              <p className="max-w-xl text-2xl font-bold leading-tight tracking-[-0.02em] text-ink sm:text-3xl">
+              <p className="max-w-3xl text-3xl font-bold leading-tight tracking-[-0.02em] text-ink sm:text-4xl xl:text-5xl">
                 Designed by eye. Scaled with AI.
               </p>
             </div>
@@ -148,7 +148,7 @@ export function HeroSection({ onOpenFilm }: HeroSectionProps) {
               {HERO_CAPABILITIES.map((cap) => (
                 <li
                   key={cap}
-                  className="flex items-center justify-between py-2.5 font-mono text-xs font-medium tracking-wider text-ink sm:text-[13px]"
+                  className="flex items-center justify-between py-3.5 font-mono text-sm font-medium tracking-wider text-ink sm:text-base"
                 >
                   <span>+ {cap}</span>
                   <span className="text-[11px] text-muted" aria-hidden="true">
@@ -162,7 +162,7 @@ export function HeroSection({ onOpenFilm }: HeroSectionProps) {
 
         {/* Massive Edge-to-Edge Display Headline */}
         <div className="border-b border-hairline py-6 sm:py-10">
-          <h1 className="w-full text-[clamp(2.85rem,13.1vw,11.75rem)] font-extrabold leading-[0.86] tracking-[-0.04em] text-ink uppercase">
+          <h1 className="w-full text-[clamp(2.85rem,13.6vw,17rem)] font-extrabold leading-[0.86] tracking-[-0.04em] text-ink uppercase">
             AI ARCHITECT
           </h1>
         </div>
