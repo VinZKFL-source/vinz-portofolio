@@ -17,18 +17,16 @@ const jetBrainsMono = JetBrains_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "VINZ. — Kevin Ferdinand Lieman | Clipper, UGC & Landing Pages",
+  title: "Kevin Ferdinand Lieman — Portfolio",
   description:
-    "Short-form clipper and faceless UGC producer, landing page builder, and cybersecurity-certified operator based in Indonesia, working online over chat/email.",
+    "Portfolio of Kevin Ferdinand Lieman, Computer Science student at Binus University working on AI agents, cybersecurity, short-form video, and web projects.",
   keywords: [
-    "Short-Form Clipper",
-    "Faceless UGC",
-    "Landing Pages",
     "Kevin Ferdinand Lieman",
-    "VinZ HQ",
+    "Portfolio",
+    "AI Agents",
+    "Cybersecurity",
+    "Binus University",
     "Next.js",
-    "TikTok Clips",
-    "Missed-Call Recovery",
   ],
 };
 
